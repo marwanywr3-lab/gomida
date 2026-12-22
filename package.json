@@ -1,0 +1,31 @@
+{
+  "name": "ghummaidha",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "bake": "tsx scripts/bake.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --mode single",
+    "preview": "vite preview --host",
+    "test": "tsx tests/run.ts",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@fontsource/baloo-bhaijaan-2": "^5.3.1",
+    "@fontsource/lalezar": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three-mesh-bvh": "^0.10.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

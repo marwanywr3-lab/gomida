@@ -1,0 +1,4546 @@
+{
+ "file": "hide_and_seek_room.glb",
+ "format": "glTF 2.0 binary",
+ "units": "meters",
+ "up": "+Y",
+ "forward": "-Z at yaw 0",
+ "floor_y": 0,
+ "origin": "floor, middle of the room",
+ "room_inner_size": {
+  "x": 3.89,
+  "y": 2.9,
+  "z": 3.8
+ },
+ "triangles": 192116,
+ "how_to_open": "Move the node named in \"node\" from closed_value to open_value along or around \"axis\" (parent axes). Or play its clip once; play it backwards to close.",
+ "clips": [
+  "desk_drawer_open",
+  "desk_door_open",
+  "pc_unit_high_drawer_open",
+  "pc_unit_low_drawer_open",
+  "room_door_open",
+  "window_sash_open",
+  "wardrobe_a_door_left_open",
+  "wardrobe_b_door_left_open",
+  "wardrobe_a_door_right_open",
+  "wardrobe_b_door_right_open",
+  "dresser_drawer_1_open",
+  "dresser_drawer_2_open",
+  "dresser_drawer_3_open",
+  "dresser_drawer_4_open",
+  "dresser_drawer_5_open",
+  "dresser_drawer_6_open",
+  "bed_a_curtain_open",
+  "bed_b_curtain_open",
+  "nightstand_drawer_low_open",
+  "nightstand_drawer_high_open",
+  "sofa_seat_lid_open",
+  "chair_seat_turn",
+  "hall_drawer_low_open",
+  "hall_drawer_mid_open",
+  "hall_drawer_high_open"
+ ],
+ "openable": [
+  {
+   "node": "desk_drawer",
+   "parent": null,
+   "box_min": [
+    0.469,
+    0.524,
+    -1.83
+   ],
+   "box_max": [
+    0.861,
+    0.676,
+    -1.25
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.392,
+    0.152,
+    0.58
+   ],
+   "motion": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.38,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    0.665,
+    0.6,
+    -1.27
+   ],
+   "clip": "desk_drawer_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "desk_door",
+   "parent": null,
+   "box_min": [
+    0.469,
+    0.042,
+    -1.266
+   ],
+   "box_max": [
+    0.861,
+    0.518,
+    -1.248
+   ],
+   "triangles": 30,
+   "type": "moving",
+   "size": [
+    0.392,
+    0.476,
+    0.018
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.5708,
+   "open_degrees": 90.0,
+   "unit": "radians",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    0.861,
+    0.28,
+    -1.268
+   ],
+   "clip": "desk_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "pc_unit_high_drawer",
+   "parent": null,
+   "box_min": [
+    -0.935,
+    0.296,
+    -1.88
+   ],
+   "box_max": [
+    -0.539,
+    0.528,
+    -1.42
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.396,
+    0.232,
+    0.46
+   ],
+   "motion": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.3,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -0.737,
+    0.412,
+    -1.44
+   ],
+   "clip": "pc_unit_high_drawer_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "pc_unit_low_drawer",
+   "parent": null,
+   "box_min": [
+    -0.935,
+    0.056,
+    -1.88
+   ],
+   "box_max": [
+    -0.539,
+    0.288,
+    -1.42
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.396,
+    0.232,
+    0.46
+   ],
+   "motion": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.3,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -0.737,
+    0.172,
+    -1.44
+   ],
+   "clip": "pc_unit_low_drawer_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_1",
+   "parent": null,
+   "box_min": [
+    -1.299,
+    0.006,
+    -1.809
+   ],
+   "box_max": [
+    -1.22,
+    2.042,
+    -1.73
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.18682,
+   "open_degrees": 68.0,
+   "unit": "radians",
+   "start_value_in_photo": 1.1519,
+   "interactive": true,
+   "closed_position": [
+    -1.2193,
+    1.024,
+    -1.8093
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "window_sash",
+   "parent": null,
+   "box_min": [
+    1.978,
+    1.137,
+    -0.83
+   ],
+   "box_max": [
+    2.003,
+    2.063,
+    -0.23
+   ],
+   "triangles": 160,
+   "type": "moving",
+   "size": [
+    0.025,
+    0.926,
+    0.6
+   ],
+   "motion": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.5,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    1.993,
+    1.6,
+    -0.53
+   ],
+   "clip": "window_sash_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "wardrobe_a_door_left",
+   "parent": null,
+   "box_min": [
+    -1.453,
+    0.062,
+    1.142
+   ],
+   "box_max": [
+    -1.406,
+    1.894,
+    1.526
+   ],
+   "triangles": 138,
+   "type": "moving",
+   "size": [
+    0.047,
+    1.832,
+    0.384
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": -1.5708,
+   "open_degrees": -90.0,
+   "unit": "radians",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.454,
+    0.978,
+    1.526
+   ],
+   "clip": "wardrobe_a_door_left_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "wardrobe_b_door_left",
+   "parent": null,
+   "box_min": [
+    -1.453,
+    0.062,
+    -0.478
+   ],
+   "box_max": [
+    -1.406,
+    1.894,
+    -0.094
+   ],
+   "triangles": 138,
+   "type": "moving",
+   "size": [
+    0.047,
+    1.832,
+    0.384
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": -1.5708,
+   "open_degrees": -90.0,
+   "unit": "radians",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.454,
+    0.978,
+    -0.094
+   ],
+   "clip": "wardrobe_b_door_left_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "wardrobe_a_door_right",
+   "parent": null,
+   "box_min": [
+    -1.453,
+    0.062,
+    0.754
+   ],
+   "box_max": [
+    -1.406,
+    1.894,
+    1.138
+   ],
+   "triangles": 144,
+   "type": "moving",
+   "size": [
+    0.047,
+    1.832,
+    0.384
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.5708,
+   "open_degrees": 90.0,
+   "unit": "radians",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.454,
+    0.978,
+    0.754
+   ],
+   "clip": "wardrobe_a_door_right_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "wardrobe_b_door_right",
+   "parent": null,
+   "box_min": [
+    -1.453,
+    0.062,
+    -0.866
+   ],
+   "box_max": [
+    -1.406,
+    1.894,
+    -0.482
+   ],
+   "triangles": 144,
+   "type": "moving",
+   "size": [
+    0.047,
+    1.832,
+    0.384
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.5708,
+   "open_degrees": 90.0,
+   "unit": "radians",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.454,
+    0.978,
+    -0.866
+   ],
+   "clip": "wardrobe_b_door_right_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "dresser_drawer_1",
+   "parent": null,
+   "box_min": [
+    -1.916,
+    0.062,
+    -0.068
+   ],
+   "box_max": [
+    -1.447,
+    0.248,
+    0.728
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.469,
+    0.186,
+    0.796
+   ],
+   "motion": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.34,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.466,
+    0.155,
+    0.33
+   ],
+   "clip": "dresser_drawer_1_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "dresser_drawer_2",
+   "parent": null,
+   "box_min": [
+    -1.916,
+    0.252,
+    -0.068
+   ],
+   "box_max": [
+    -1.447,
+    0.438,
+    0.728
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.469,
+    0.186,
+    0.796
+   ],
+   "motion": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.34,
+   "unit": "meters",
+   "start_value_in_photo": 0.11,
+   "interactive": true,
+   "closed_position": [
+    -1.466,
+    0.345,
+    0.33
+   ],
+   "clip": "dresser_drawer_2_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "dresser_drawer_3",
+   "parent": null,
+   "box_min": [
+    -1.916,
+    0.442,
+    -0.068
+   ],
+   "box_max": [
+    -1.447,
+    0.628,
+    0.728
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.469,
+    0.186,
+    0.796
+   ],
+   "motion": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.34,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.466,
+    0.535,
+    0.33
+   ],
+   "clip": "dresser_drawer_3_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "dresser_drawer_4",
+   "parent": null,
+   "box_min": [
+    -1.916,
+    0.632,
+    -0.068
+   ],
+   "box_max": [
+    -1.447,
+    0.818,
+    0.728
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.469,
+    0.186,
+    0.796
+   ],
+   "motion": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.34,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.466,
+    0.725,
+    0.33
+   ],
+   "clip": "dresser_drawer_4_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "dresser_drawer_5",
+   "parent": null,
+   "box_min": [
+    -1.916,
+    0.822,
+    -0.068
+   ],
+   "box_max": [
+    -1.447,
+    1.008,
+    0.728
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.469,
+    0.186,
+    0.796
+   ],
+   "motion": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.34,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.466,
+    0.915,
+    0.33
+   ],
+   "clip": "dresser_drawer_5_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "dresser_drawer_6",
+   "parent": null,
+   "box_min": [
+    -1.916,
+    1.012,
+    -0.068
+   ],
+   "box_max": [
+    -1.447,
+    1.198,
+    0.728
+   ],
+   "triangles": 66,
+   "type": "moving",
+   "size": [
+    0.469,
+    0.186,
+    0.796
+   ],
+   "motion": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.34,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -1.466,
+    1.105,
+    0.33
+   ],
+   "clip": "dresser_drawer_6_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "bed_a_curtain",
+   "parent": null,
+   "box_min": [
+    0.902,
+    0.105,
+    -1.145
+   ],
+   "box_max": [
+    0.924,
+    0.421,
+    0.131
+   ],
+   "triangles": 1434,
+   "type": "moving",
+   "size": [
+    0.022,
+    0.316,
+    1.276
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "closed_value": 0,
+   "open_value": -1.22173,
+   "open_degrees": -70.0,
+   "unit": "radians",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    0.924,
+    0.425,
+    -0.5071
+   ],
+   "clip": "bed_a_curtain_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "bed_b_curtain",
+   "parent": null,
+   "box_min": [
+    -0.086,
+    0.105,
+    0.855
+   ],
+   "box_max": [
+    1.19,
+    0.421,
+    0.877
+   ],
+   "triangles": 1434,
+   "type": "moving",
+   "size": [
+    1.276,
+    0.316,
+    0.022
+   ],
+   "motion": "rotate",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.22173,
+   "open_degrees": 70.0,
+   "unit": "radians",
+   "start_value_in_photo": -0.0,
+   "interactive": true,
+   "closed_position": [
+    0.5521,
+    0.425,
+    0.877
+   ],
+   "clip": "bed_b_curtain_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "nightstand_drawer_low",
+   "parent": null,
+   "box_min": [
+    1.565,
+    0.052,
+    0.247
+   ],
+   "box_max": [
+    1.924,
+    0.278,
+    0.693
+   ],
+   "triangles": 68,
+   "type": "moving",
+   "size": [
+    0.359,
+    0.226,
+    0.446
+   ],
+   "motion": "slide",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.24,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    1.584,
+    0.165,
+    0.47
+   ],
+   "clip": "nightstand_drawer_low_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "nightstand_drawer_high",
+   "parent": null,
+   "box_min": [
+    1.565,
+    0.287,
+    0.247
+   ],
+   "box_max": [
+    1.924,
+    0.513,
+    0.693
+   ],
+   "triangles": 68,
+   "type": "moving",
+   "size": [
+    0.359,
+    0.226,
+    0.446
+   ],
+   "motion": "slide",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 0.24,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    1.584,
+    0.4,
+    0.47
+   ],
+   "clip": "nightstand_drawer_high_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "sofa_seat_lid",
+   "parent": null,
+   "box_min": [
+    -0.978,
+    0.384,
+    0.435
+   ],
+   "box_max": [
+    -0.112,
+    0.504,
+    1.478
+   ],
+   "triangles": 1038,
+   "type": "moving",
+   "size": [
+    0.866,
+    0.12,
+    1.043
+   ],
+   "motion": "rotate",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.18682,
+   "open_degrees": 68.0,
+   "unit": "radians",
+   "start_value_in_photo": -0.0,
+   "interactive": true,
+   "closed_position": [
+    -0.545,
+    0.504,
+    1.478
+   ],
+   "clip": "sofa_seat_lid_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "chair_seat",
+   "parent": null,
+   "box_min": [
+    -0.483,
+    0.42,
+    -0.893
+   ],
+   "box_max": [
+    0.179,
+    1.08,
+    -0.248
+   ],
+   "triangles": 2384,
+   "type": "moving",
+   "size": [
+    0.662,
+    0.66,
+    0.646
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 1.5708,
+   "open_degrees": 90.0,
+   "unit": "radians",
+   "min_value": -3.1416,
+   "max_value": 3.1416,
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -0.135,
+    0.7505,
+    -0.61
+   ],
+   "clip": "chair_seat_turn",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "hall_drawer_low",
+   "parent": null,
+   "box_min": [
+    -2.882,
+    0.047,
+    -2.837
+   ],
+   "box_max": [
+    -2.052,
+    0.333,
+    -2.007
+   ],
+   "triangles": 212,
+   "type": "moving",
+   "size": [
+    0.83,
+    0.286,
+    0.83
+   ],
+   "motion": "slide",
+   "axis": [
+    0.70711,
+    0.0,
+    0.70711
+   ],
+   "closed_value": 0,
+   "open_value": 0.3,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -2.3465,
+    0.1902,
+    -2.3015
+   ],
+   "clip": "hall_drawer_low_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "hall_drawer_mid",
+   "parent": null,
+   "box_min": [
+    -2.882,
+    0.337,
+    -2.837
+   ],
+   "box_max": [
+    -2.052,
+    0.623,
+    -2.007
+   ],
+   "triangles": 212,
+   "type": "moving",
+   "size": [
+    0.83,
+    0.286,
+    0.83
+   ],
+   "motion": "slide",
+   "axis": [
+    0.70711,
+    0.0,
+    0.70711
+   ],
+   "closed_value": 0,
+   "open_value": 0.3,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -2.3465,
+    0.4802,
+    -2.3015
+   ],
+   "clip": "hall_drawer_mid_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  },
+  {
+   "node": "hall_drawer_high",
+   "parent": null,
+   "box_min": [
+    -2.882,
+    0.627,
+    -2.837
+   ],
+   "box_max": [
+    -2.052,
+    0.913,
+    -2.007
+   ],
+   "triangles": 212,
+   "type": "moving",
+   "size": [
+    0.83,
+    0.286,
+    0.83
+   ],
+   "motion": "slide",
+   "axis": [
+    0.70711,
+    0.0,
+    0.70711
+   ],
+   "closed_value": 0,
+   "open_value": 0.3,
+   "unit": "meters",
+   "start_value_in_photo": 0.0,
+   "interactive": true,
+   "closed_position": [
+    -2.3465,
+    0.7702,
+    -2.3015
+   ],
+   "clip": "hall_drawer_high_open",
+   "collider": "trimesh",
+   "body": "kinematic"
+  }
+ ],
+ "followers": [
+  {
+   "node": "door_leaf_2",
+   "parent": "door_leaf_1",
+   "box_min": [
+    -1.378,
+    0.006,
+    -1.73
+   ],
+   "box_max": [
+    -1.299,
+    2.042,
+    -1.651
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": -2.37365,
+   "open_degrees": -136.0,
+   "unit": "radians",
+   "start_value_in_photo": -2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_3",
+   "parent": "door_leaf_2",
+   "box_min": [
+    -1.457,
+    0.006,
+    -1.651
+   ],
+   "box_max": [
+    -1.378,
+    2.042,
+    -1.572
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 2.37365,
+   "open_degrees": 136.0,
+   "unit": "radians",
+   "start_value_in_photo": 2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_4",
+   "parent": "door_leaf_3",
+   "box_min": [
+    -1.536,
+    0.006,
+    -1.571
+   ],
+   "box_max": [
+    -1.457,
+    2.042,
+    -1.493
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": -2.37365,
+   "open_degrees": -136.0,
+   "unit": "radians",
+   "start_value_in_photo": -2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_5",
+   "parent": "door_leaf_4",
+   "box_min": [
+    -1.615,
+    0.006,
+    -1.492
+   ],
+   "box_max": [
+    -1.536,
+    2.042,
+    -1.413
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 2.37365,
+   "open_degrees": 136.0,
+   "unit": "radians",
+   "start_value_in_photo": 2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_6",
+   "parent": "door_leaf_5",
+   "box_min": [
+    -1.695,
+    0.006,
+    -1.413
+   ],
+   "box_max": [
+    -1.616,
+    2.042,
+    -1.334
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": -2.37365,
+   "open_degrees": -136.0,
+   "unit": "radians",
+   "start_value_in_photo": -2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_7",
+   "parent": "door_leaf_6",
+   "box_min": [
+    -1.774,
+    0.006,
+    -1.334
+   ],
+   "box_max": [
+    -1.695,
+    2.042,
+    -1.255
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": 2.37365,
+   "open_degrees": 136.0,
+   "unit": "radians",
+   "start_value_in_photo": 2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  },
+  {
+   "node": "door_leaf_8",
+   "parent": "door_leaf_7",
+   "box_min": [
+    -1.853,
+    0.006,
+    -1.255
+   ],
+   "box_max": [
+    -1.774,
+    2.042,
+    -1.176
+   ],
+   "triangles": 20,
+   "type": "moving",
+   "size": [
+    0.079,
+    2.036,
+    0.079
+   ],
+   "motion": "rotate",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "closed_value": 0,
+   "open_value": -2.37365,
+   "open_degrees": -136.0,
+   "unit": "radians",
+   "start_value_in_photo": -2.3038,
+   "interactive": false,
+   "closed_position": [
+    -0.0792,
+    0.0,
+    0.0792
+   ],
+   "clip": "room_door_open",
+   "collider": "box",
+   "body": "kinematic"
+  }
+ ],
+ "hiding_places": [
+  {
+   "node": "hide_wardrobe_a",
+   "position": [
+    -1.688,
+    0.929,
+    1.01
+   ],
+   "clear_size": [
+    0.45,
+    1.68,
+    0.45
+   ],
+   "fits": "person standing, up to about 170 cm, tight in depth",
+   "size_class": "adult",
+   "open_first": [
+    "wardrobe_a_door_left",
+    "wardrobe_a_door_right"
+   ],
+   "how": "in front of the hanging clothes, right half; doors open into the room",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_under_bed_a",
+   "position": [
+    1.423,
+    0.187,
+    -0.78
+   ],
+   "clear_size": [
+    0.91,
+    0.35,
+    1.71
+   ],
+   "fits": "person lying",
+   "size_class": "adult",
+   "open_first": [
+    "bed_a_curtain"
+   ],
+   "how": "lift the cloth on the room side, or from the open foot end; 330 clear under the side board",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_under_bed_b",
+   "position": [
+    0.925,
+    0.187,
+    1.38
+   ],
+   "clear_size": [
+    1.91,
+    0.35,
+    0.91
+   ],
+   "fits": "person lying",
+   "size_class": "adult",
+   "open_first": [
+    "bed_b_curtain"
+   ],
+   "how": "lift the cloth on the room side, or crawl between bed and sofa; 330 clear under the side board",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_sofa_storage",
+   "position": [
+    -0.52,
+    0.214,
+    1.07
+   ],
+   "clear_size": [
+    0.7,
+    0.31,
+    1.11
+   ],
+   "fits": "person curled up, tight; easy for a small character",
+   "size_class": "adult",
+   "open_first": [
+    "sofa_seat_lid"
+   ],
+   "how": "turn the seat up",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_under_desk",
+   "position": [
+    -0.01,
+    0.34,
+    -1.57
+   ],
+   "clear_size": [
+    0.93,
+    0.65,
+    0.63
+   ],
+   "fits": "person crouching",
+   "size_class": "adult",
+   "open_first": [],
+   "how": "walk in from the front, behind the chair",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_hall_left_of_door",
+   "position": [
+    -2.159,
+    1.005,
+    -1.301
+   ],
+   "clear_size": [
+    0.23,
+    1.98,
+    0.29
+   ],
+   "fits": "person standing behind the wall",
+   "size_class": "adult",
+   "open_first": [
+    "door_leaf_1"
+   ],
+   "how": "through the doorway, then left; clear on the hall side",
+   "yaw": 0.7853981633974483,
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_hall_right_of_door",
+   "position": [
+    -1.346,
+    1.005,
+    -2.114
+   ],
+   "clear_size": [
+    0.23,
+    1.98,
+    0.29
+   ],
+   "fits": "person standing behind the wall",
+   "size_class": "adult",
+   "open_first": [
+    "door_leaf_1"
+   ],
+   "how": "through the doorway, then right, behind the folded door",
+   "yaw": 0.7853981633974483,
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_wardrobe_b_tall",
+   "position": [
+    -1.688,
+    0.941,
+    -0.669
+   ],
+   "clear_size": [
+    0.35,
+    1.69,
+    0.33
+   ],
+   "fits": "child-size or small character",
+   "size_class": "child",
+   "open_first": [
+    "wardrobe_b_door_right"
+   ],
+   "how": "right-hand door",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_wardrobe_b_shelves",
+   "position": [
+    -1.688,
+    0.28,
+    -0.29
+   ],
+   "clear_size": [
+    0.35,
+    0.35,
+    0.33
+   ],
+   "fits": "small character",
+   "size_class": "small",
+   "open_first": [
+    "wardrobe_b_door_left"
+   ],
+   "how": "lowest space, left-hand door; four more shelves above",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_desk_cabinet",
+   "position": [
+    0.665,
+    0.286,
+    -1.575
+   ],
+   "clear_size": [
+    0.33,
+    0.43,
+    0.6
+   ],
+   "fits": "small character",
+   "size_class": "small",
+   "open_first": [
+    "desk_door"
+   ],
+   "how": "desk door",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_laundry_hamper",
+   "position": [
+    -1.131,
+    0.375,
+    -1.41
+   ],
+   "clear_size": [
+    0.21,
+    0.38,
+    0.21
+   ],
+   "fits": "small character",
+   "size_class": "small",
+   "open_first": [],
+   "how": "drop in from the top",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_duvet_b_hollow",
+   "position": [
+    1.014,
+    0.69,
+    1.295
+   ],
+   "clear_size": [
+    0.19,
+    0.17,
+    0.4
+   ],
+   "fits": "small character",
+   "size_class": "small",
+   "open_first": [],
+   "how": "mouth faces the room, on top of bed B",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_corner_behind_robe",
+   "position": [
+    -1.55,
+    0.705,
+    1.715
+   ],
+   "clear_size": [
+    0.44,
+    1.22,
+    0.35
+   ],
+   "fits": "small character",
+   "size_class": "small",
+   "open_first": [],
+   "how": "through the 130 gap between bookcase and wardrobe A; partly filled by the robe",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_behind_duffel_bag",
+   "position": [
+    1.225,
+    0.155,
+    0.67
+   ],
+   "clear_size": [
+    0.53,
+    0.28,
+    0.27
+   ],
+   "fits": "small character",
+   "size_class": "small",
+   "open_first": [],
+   "how": "floor between the beds, behind the bag",
+   "type": "hide",
+   "marker": true
+  },
+  {
+   "node": "hide_desk_drawer",
+   "position": [
+    0.665,
+    0.611,
+    -1.565
+   ],
+   "clear_size": [
+    0.31,
+    0.08,
+    0.48
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "desk_drawer"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "desk_drawer"
+  },
+  {
+   "node": "hide_dresser_drawer_1",
+   "position": [
+    -1.69,
+    0.165,
+    0.33
+   ],
+   "clear_size": [
+    0.41,
+    0.11,
+    0.71
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "dresser_drawer_1"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "dresser_drawer_1"
+  },
+  {
+   "node": "hide_dresser_drawer_2",
+   "position": [
+    -1.69,
+    0.355,
+    0.33
+   ],
+   "clear_size": [
+    0.41,
+    0.11,
+    0.71
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "dresser_drawer_2"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "dresser_drawer_2"
+  },
+  {
+   "node": "hide_dresser_drawer_3",
+   "position": [
+    -1.69,
+    0.545,
+    0.33
+   ],
+   "clear_size": [
+    0.41,
+    0.11,
+    0.71
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "dresser_drawer_3"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "dresser_drawer_3"
+  },
+  {
+   "node": "hide_dresser_drawer_4",
+   "position": [
+    -1.69,
+    0.735,
+    0.33
+   ],
+   "clear_size": [
+    0.41,
+    0.11,
+    0.71
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "dresser_drawer_4"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "dresser_drawer_4"
+  },
+  {
+   "node": "hide_dresser_drawer_5",
+   "position": [
+    -1.69,
+    0.925,
+    0.33
+   ],
+   "clear_size": [
+    0.41,
+    0.11,
+    0.71
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "dresser_drawer_5"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "dresser_drawer_5"
+  },
+  {
+   "node": "hide_dresser_drawer_6",
+   "position": [
+    -1.69,
+    1.115,
+    0.33
+   ],
+   "clear_size": [
+    0.41,
+    0.11,
+    0.71
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "dresser_drawer_6"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "dresser_drawer_6"
+  },
+  {
+   "node": "hide_pc_unit_low_drawer",
+   "position": [
+    -0.737,
+    0.184,
+    -1.659
+   ],
+   "clear_size": [
+    0.31,
+    0.15,
+    0.39
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "pc_unit_low_drawer"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "pc_unit_low_drawer"
+  },
+  {
+   "node": "hide_pc_unit_high_drawer",
+   "position": [
+    -0.737,
+    0.424,
+    -1.659
+   ],
+   "clear_size": [
+    0.31,
+    0.15,
+    0.39
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "pc_unit_high_drawer"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "pc_unit_high_drawer"
+  },
+  {
+   "node": "hide_nightstand_drawer_low",
+   "position": [
+    1.753,
+    0.184,
+    0.47
+   ],
+   "clear_size": [
+    0.29,
+    0.16,
+    0.35
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "nightstand_drawer_low"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "nightstand_drawer_low"
+  },
+  {
+   "node": "hide_nightstand_drawer_high",
+   "position": [
+    1.753,
+    0.419,
+    0.47
+   ],
+   "clear_size": [
+    0.29,
+    0.16,
+    0.35
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "nightstand_drawer_high"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "type": "hide",
+   "marker": true,
+   "moves_with": "nightstand_drawer_high"
+  },
+  {
+   "node": "hide_hall_drawer_low",
+   "position": [
+    -2.488,
+    0.209,
+    -2.443
+   ],
+   "clear_size": [
+    0.71,
+    0.22,
+    0.31
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "hall_drawer_low"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "yaw": 0.7853981633974483,
+   "type": "hide",
+   "marker": true,
+   "moves_with": "hall_drawer_low"
+  },
+  {
+   "node": "hide_hall_drawer_mid",
+   "position": [
+    -2.488,
+    0.499,
+    -2.443
+   ],
+   "clear_size": [
+    0.71,
+    0.22,
+    0.31
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "hall_drawer_mid"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "yaw": 0.7853981633974483,
+   "type": "hide",
+   "marker": true,
+   "moves_with": "hall_drawer_mid"
+  },
+  {
+   "node": "hide_hall_drawer_high",
+   "position": [
+    -2.488,
+    0.789,
+    -2.443
+   ],
+   "clear_size": [
+    0.71,
+    0.22,
+    0.31
+   ],
+   "fits": "small character lying",
+   "size_class": "small",
+   "open_first": [
+    "hall_drawer_high"
+   ],
+   "how": "open the drawer; the marker moves with it",
+   "yaw": 0.7853981633974483,
+   "type": "hide",
+   "marker": true,
+   "moves_with": "hall_drawer_high"
+  }
+ ],
+ "spawn_points": [
+  {
+   "node": "spawn_player_1",
+   "position": [
+    -0.775,
+    0.012,
+    -0.1
+   ],
+   "yaw": -1.5707963267948966,
+   "type": "spawn",
+   "how": "hiders, middle of the room, looking at the window wall",
+   "clear_size": [
+    0.5,
+    1.75,
+    0.5
+   ],
+   "marker": true
+  },
+  {
+   "node": "spawn_player_2",
+   "position": [
+    0.465,
+    0.012,
+    0.45
+   ],
+   "yaw": -1.5707963267948966,
+   "type": "spawn",
+   "how": "hiders, by the two beds",
+   "clear_size": [
+    0.5,
+    1.75,
+    0.5
+   ],
+   "marker": true
+  },
+  {
+   "node": "spawn_seeker_hall",
+   "position": [
+    -1.885,
+    0.012,
+    -1.84
+   ],
+   "yaw": -0.7853981633974483,
+   "type": "spawn",
+   "how": "the seeker counts here, in the hall, looking at the room door",
+   "clear_size": [
+    0.5,
+    1.75,
+    0.5
+   ],
+   "marker": true
+  }
+ ],
+ "lights": [
+  {
+   "node": "light_pendant",
+   "position": [
+    0.015,
+    1.9,
+    0.05
+   ],
+   "type": "light",
+   "color": "#ffe2b8",
+   "suggested_intensity_candela": 10,
+   "suggested_distance_m": 8,
+   "marker": true
+  },
+  {
+   "node": "light_table_lamp",
+   "position": [
+    1.795,
+    0.9,
+    0.36
+   ],
+   "type": "light",
+   "color": "#ffe2b8",
+   "suggested_intensity_candela": 2,
+   "suggested_distance_m": 3,
+   "marker": true
+  },
+  {
+   "node": "light_wall_sconce",
+   "position": [
+    -1.735,
+    2.52,
+    0.33
+   ],
+   "type": "light",
+   "color": "#ffe2b8",
+   "suggested_intensity_candela": 3,
+   "suggested_distance_m": 4,
+   "marker": true
+  }
+ ],
+ "fixed_and_props": [
+  {
+   "node": "desk",
+   "parent": null,
+   "box_min": [
+    -0.535,
+    0.0,
+    -1.9
+   ],
+   "box_max": [
+    0.865,
+    0.73,
+    -1.25
+   ],
+   "triangles": 94,
+   "type": "fixed",
+   "size": [
+    1.4,
+    0.73,
+    0.65
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "pc_drawer_unit",
+   "parent": null,
+   "box_min": [
+    -0.937,
+    0.0,
+    -1.9
+   ],
+   "box_max": [
+    -0.537,
+    0.55,
+    -1.42
+   ],
+   "triangles": 52,
+   "type": "fixed",
+   "size": [
+    0.4,
+    0.55,
+    0.48
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "pc_case",
+   "parent": null,
+   "box_min": [
+    -0.78,
+    0.55,
+    -1.888
+   ],
+   "box_max": [
+    -0.565,
+    1.034,
+    -1.424
+   ],
+   "triangles": 2680,
+   "type": "fixed",
+   "size": [
+    0.215,
+    0.484,
+    0.464
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "pc_fan_low",
+   "parent": null,
+   "box_min": [
+    -0.746,
+    0.637,
+    -1.467
+   ],
+   "box_max": [
+    -0.6,
+    0.783,
+    -1.453
+   ],
+   "triangles": 1452,
+   "type": "fixed",
+   "size": [
+    0.146,
+    0.146,
+    0.014
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "pc_fan_high",
+   "parent": null,
+   "box_min": [
+    -0.746,
+    0.832,
+    -1.467
+   ],
+   "box_max": [
+    -0.6,
+    0.978,
+    -1.453
+   ],
+   "triangles": 1452,
+   "type": "fixed",
+   "size": [
+    0.146,
+    0.146,
+    0.014
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "pc_fan_cooler",
+   "parent": null,
+   "box_min": [
+    -0.63,
+    0.86,
+    -1.758
+   ],
+   "box_max": [
+    -0.616,
+    0.98,
+    -1.638
+   ],
+   "triangles": 1320,
+   "type": "fixed",
+   "size": [
+    0.014,
+    0.12,
+    0.12
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "desk_mat",
+   "parent": null,
+   "box_min": [
+    -0.215,
+    0.73,
+    -1.608
+   ],
+   "box_max": [
+    0.605,
+    0.733,
+    -1.254
+   ],
+   "triangles": 132,
+   "type": "fixed",
+   "size": [
+    0.82,
+    0.003,
+    0.354
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "monitor_riser",
+   "parent": null,
+   "box_min": [
+    -0.05,
+    0.73,
+    -1.85
+   ],
+   "box_max": [
+    0.41,
+    0.84,
+    -1.61
+   ],
+   "triangles": 246,
+   "type": "fixed",
+   "size": [
+    0.46,
+    0.11,
+    0.24
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "monitor_box",
+   "parent": null,
+   "box_min": [
+    -0.417,
+    0.73,
+    -1.83
+   ],
+   "box_max": [
+    -0.177,
+    0.805,
+    -1.65
+   ],
+   "triangles": 530,
+   "type": "fixed",
+   "size": [
+    0.24,
+    0.075,
+    0.18
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "keyboard_main",
+   "parent": null,
+   "box_min": [
+    -0.18,
+    0.733,
+    -1.708
+   ],
+   "box_max": [
+    0.27,
+    0.767,
+    -1.392
+   ],
+   "triangles": 9042,
+   "type": "fixed",
+   "size": [
+    0.45,
+    0.034,
+    0.317
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "keyboard_slim",
+   "parent": null,
+   "box_min": [
+    -0.163,
+    0.841,
+    -1.742
+   ],
+   "box_max": [
+    0.277,
+    0.863,
+    -1.607
+   ],
+   "triangles": 8982,
+   "type": "fixed",
+   "size": [
+    0.44,
+    0.022,
+    0.135
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "paper_sheet",
+   "parent": null,
+   "box_min": [
+    0.087,
+    0.84,
+    -1.837
+   ],
+   "box_max": [
+    0.403,
+    0.841,
+    -1.603
+   ],
+   "triangles": 24,
+   "type": "fixed",
+   "size": [
+    0.317,
+    0.001,
+    0.235
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "monitor_right",
+   "parent": null,
+   "box_min": [
+    -0.031,
+    0.841,
+    -1.825
+   ],
+   "box_max": [
+    0.504,
+    1.251,
+    -1.75
+   ],
+   "triangles": 2588,
+   "type": "fixed",
+   "size": [
+    0.535,
+    0.41,
+    0.075
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "monitor_left",
+   "parent": null,
+   "box_min": [
+    -0.563,
+    0.805,
+    -1.857
+   ],
+   "box_max": [
+    -0.032,
+    1.248,
+    -1.643
+   ],
+   "triangles": 3316,
+   "type": "fixed",
+   "size": [
+    0.53,
+    0.443,
+    0.214
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "papers",
+   "parent": null,
+   "box_min": [
+    -0.597,
+    0.73,
+    -1.536
+   ],
+   "box_max": [
+    -0.233,
+    0.732,
+    -1.194
+   ],
+   "triangles": 448,
+   "type": "fixed",
+   "size": [
+    0.364,
+    0.002,
+    0.342
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "bottle_black",
+   "parent": null,
+   "box_min": [
+    -0.351,
+    0.73,
+    -1.506
+   ],
+   "box_max": [
+    -0.279,
+    0.908,
+    -1.434
+   ],
+   "triangles": 856,
+   "type": "fixed",
+   "size": [
+    0.072,
+    0.178,
+    0.072
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "charger",
+   "parent": null,
+   "box_min": [
+    -0.272,
+    0.733,
+    -1.464
+   ],
+   "box_max": [
+    -0.188,
+    0.762,
+    -1.396
+   ],
+   "triangles": 904,
+   "type": "fixed",
+   "size": [
+    0.084,
+    0.029,
+    0.069
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "cupcake",
+   "parent": null,
+   "box_min": [
+    -0.277,
+    0.73,
+    -1.58
+   ],
+   "box_max": [
+    -0.217,
+    0.772,
+    -1.52
+   ],
+   "triangles": 1222,
+   "type": "fixed",
+   "size": [
+    0.06,
+    0.042,
+    0.06
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "face_mask",
+   "parent": null,
+   "box_min": [
+    -0.359,
+    0.73,
+    -1.66
+   ],
+   "box_max": [
+    -0.267,
+    0.893,
+    -1.614
+   ],
+   "triangles": 202,
+   "type": "fixed",
+   "size": [
+    0.092,
+    0.163,
+    0.046
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "small_mouse",
+   "parent": null,
+   "box_min": [
+    -0.169,
+    0.73,
+    -1.722
+   ],
+   "box_max": [
+    -0.102,
+    0.759,
+    -1.628
+   ],
+   "triangles": 1006,
+   "type": "fixed",
+   "size": [
+    0.067,
+    0.029,
+    0.093
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "mouse",
+   "parent": null,
+   "box_min": [
+    0.306,
+    0.733,
+    -1.618
+   ],
+   "box_max": [
+    0.378,
+    0.769,
+    -1.499
+   ],
+   "triangles": 1222,
+   "type": "fixed",
+   "size": [
+    0.072,
+    0.036,
+    0.119
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "small_carton",
+   "parent": null,
+   "box_min": [
+    0.194,
+    0.733,
+    -1.541
+   ],
+   "box_max": [
+    0.296,
+    0.757,
+    -1.463
+   ],
+   "triangles": 24,
+   "type": "fixed",
+   "size": [
+    0.102,
+    0.024,
+    0.078
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "pen",
+   "parent": null,
+   "box_min": [
+    0.104,
+    0.733,
+    -1.478
+   ],
+   "box_max": [
+    0.242,
+    0.741,
+    -1.444
+   ],
+   "triangles": 124,
+   "type": "fixed",
+   "size": [
+    0.138,
+    0.008,
+    0.034
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "prayer_beads_black",
+   "parent": null,
+   "box_min": [
+    0.02,
+    0.733,
+    -1.403
+   ],
+   "box_max": [
+    0.126,
+    0.741,
+    -1.33
+   ],
+   "triangles": 1060,
+   "type": "fixed",
+   "size": [
+    0.106,
+    0.008,
+    0.073
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "prayer_beads_white",
+   "parent": null,
+   "box_min": [
+    0.262,
+    0.733,
+    -1.453
+   ],
+   "box_max": [
+    0.386,
+    0.741,
+    -1.357
+   ],
+   "triangles": 1432,
+   "type": "fixed",
+   "size": [
+    0.123,
+    0.008,
+    0.095
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "wallet",
+   "parent": null,
+   "box_min": [
+    0.398,
+    0.733,
+    -1.505
+   ],
+   "box_max": [
+    0.512,
+    0.75,
+    -1.415
+   ],
+   "triangles": 402,
+   "type": "fixed",
+   "size": [
+    0.113,
+    0.017,
+    0.09
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "bottle_blue",
+   "parent": null,
+   "box_min": [
+    0.526,
+    0.73,
+    -1.711
+   ],
+   "box_max": [
+    0.611,
+    0.972,
+    -1.639
+   ],
+   "triangles": 1486,
+   "type": "fixed",
+   "size": [
+    0.085,
+    0.242,
+    0.072
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "bamboo_vase",
+   "parent": null,
+   "box_min": [
+    0.467,
+    0.73,
+    -1.869
+   ],
+   "box_max": [
+    0.671,
+    1.154,
+    -1.814
+   ],
+   "triangles": 2944,
+   "type": "fixed",
+   "size": [
+    0.204,
+    0.424,
+    0.055
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "desk_card_frame",
+   "parent": null,
+   "box_min": [
+    0.57,
+    0.73,
+    -1.861
+   ],
+   "box_max": [
+    0.7,
+    0.903,
+    -1.817
+   ],
+   "triangles": 1438,
+   "type": "fixed",
+   "size": [
+    0.13,
+    0.173,
+    0.044
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "headphone_stand",
+   "parent": null,
+   "box_min": [
+    0.622,
+    0.73,
+    -1.717
+   ],
+   "box_max": [
+    0.744,
+    0.965,
+    -1.593
+   ],
+   "triangles": 324,
+   "type": "fixed",
+   "size": [
+    0.122,
+    0.235,
+    0.124
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "magazine_file",
+   "parent": null,
+   "box_min": [
+    0.77,
+    0.73,
+    -1.82
+   ],
+   "box_max": [
+    0.86,
+    1.04,
+    -1.57
+   ],
+   "triangles": 3146,
+   "type": "fixed",
+   "size": [
+    0.09,
+    0.31,
+    0.25
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "tablet",
+   "parent": null,
+   "box_min": [
+    0.794,
+    0.732,
+    -1.809
+   ],
+   "box_max": [
+    0.802,
+    0.98,
+    -1.63
+   ],
+   "triangles": 218,
+   "type": "fixed",
+   "size": [
+    0.008,
+    0.248,
+    0.179
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "notebook",
+   "parent": null,
+   "box_min": [
+    0.822,
+    0.732,
+    -1.805
+   ],
+   "box_max": [
+    0.836,
+    0.972,
+    -1.635
+   ],
+   "triangles": 92,
+   "type": "fixed",
+   "size": [
+    0.014,
+    0.24,
+    0.17
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "laptop",
+   "parent": null,
+   "box_min": [
+    0.502,
+    0.733,
+    -1.506
+   ],
+   "box_max": [
+    0.872,
+    0.751,
+    -1.246
+   ],
+   "triangles": 792,
+   "type": "fixed",
+   "size": [
+    0.371,
+    0.018,
+    0.259
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "green_book",
+   "parent": null,
+   "box_min": [
+    0.528,
+    0.751,
+    -1.559
+   ],
+   "box_max": [
+    0.802,
+    0.765,
+    -1.237
+   ],
+   "triangles": 290,
+   "type": "fixed",
+   "size": [
+    0.274,
+    0.014,
+    0.322
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "headphones_on_stand",
+   "parent": null,
+   "box_min": [
+    0.599,
+    0.801,
+    -1.745
+   ],
+   "box_max": [
+    0.767,
+    0.986,
+    -1.565
+   ],
+   "triangles": 1764,
+   "type": "fixed",
+   "size": [
+    0.169,
+    0.185,
+    0.181
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "headphones_on_book",
+   "parent": null,
+   "box_min": [
+    0.519,
+    0.765,
+    -1.504
+   ],
+   "box_max": [
+    0.721,
+    0.841,
+    -1.292
+   ],
+   "triangles": 1764,
+   "type": "fixed",
+   "size": [
+    0.202,
+    0.076,
+    0.212
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "room_floor",
+   "parent": null,
+   "box_min": [
+    -1.945,
+    -0.06,
+    -1.9
+   ],
+   "box_max": [
+    1.945,
+    0.0,
+    1.9
+   ],
+   "triangles": 854,
+   "type": "fixed",
+   "size": [
+    3.89,
+    0.06,
+    3.8
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wall_behind_desk",
+   "parent": null,
+   "box_min": [
+    -1.065,
+    0.0,
+    -2.0
+   ],
+   "box_max": [
+    2.045,
+    2.9,
+    -1.892
+   ],
+   "triangles": 28,
+   "type": "fixed",
+   "size": [
+    3.11,
+    2.9,
+    0.108
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wall_with_window",
+   "parent": null,
+   "box_min": [
+    1.945,
+    0.0,
+    -1.9
+   ],
+   "box_max": [
+    2.045,
+    2.9,
+    2.0
+   ],
+   "triangles": 52,
+   "type": "fixed",
+   "size": [
+    0.1,
+    2.9,
+    3.9
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "wall_behind_shelves",
+   "parent": null,
+   "box_min": [
+    -2.045,
+    0.0,
+    1.892
+   ],
+   "box_max": [
+    1.945,
+    2.9,
+    2.0
+   ],
+   "triangles": 24,
+   "type": "fixed",
+   "size": [
+    3.99,
+    2.9,
+    0.108
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wall_behind_wardrobes",
+   "parent": null,
+   "box_min": [
+    -2.045,
+    0.0,
+    -1.02
+   ],
+   "box_max": [
+    -1.937,
+    2.9,
+    1.9
+   ],
+   "triangles": 28,
+   "type": "fixed",
+   "size": [
+    0.108,
+    2.9,
+    2.92
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wall_with_door",
+   "parent": null,
+   "box_min": [
+    -2.016,
+    0.0,
+    -1.971
+   ],
+   "box_max": [
+    -1.065,
+    2.9,
+    -1.02
+   ],
+   "triangles": 28,
+   "type": "fixed",
+   "size": [
+    0.95,
+    2.9,
+    0.95
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "door_frame",
+   "parent": null,
+   "box_min": [
+    -1.908,
+    0.0,
+    -1.863
+   ],
+   "box_max": [
+    -1.139,
+    2.105,
+    -1.094
+   ],
+   "triangles": 44,
+   "type": "fixed",
+   "size": [
+    0.769,
+    2.105,
+    0.769
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "ceiling",
+   "parent": null,
+   "box_min": [
+    -2.045,
+    2.9,
+    -2.0
+   ],
+   "box_max": [
+    2.045,
+    3.12,
+    2.0
+   ],
+   "triangles": 302,
+   "type": "fixed",
+   "size": [
+    4.09,
+    0.22,
+    4.0
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "ceiling_trim",
+   "parent": null,
+   "box_min": [
+    -1.944,
+    2.78,
+    -1.899
+   ],
+   "box_max": [
+    1.944,
+    2.98,
+    1.899
+   ],
+   "triangles": 172,
+   "type": "fixed",
+   "size": [
+    3.888,
+    0.2,
+    3.798
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "downlights",
+   "parent": null,
+   "box_min": [
+    -1.725,
+    2.894,
+    -1.68
+   ],
+   "box_max": [
+    1.725,
+    2.9,
+    1.68
+   ],
+   "triangles": 3436,
+   "type": "fixed",
+   "size": [
+    3.45,
+    0.006,
+    3.36
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "pendant_lamp",
+   "parent": null,
+   "box_min": [
+    -0.17,
+    1.945,
+    -0.135
+   ],
+   "box_max": [
+    0.2,
+    3.059,
+    0.235
+   ],
+   "triangles": 16690,
+   "type": "fixed",
+   "size": [
+    0.37,
+    1.114,
+    0.37
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "window_frame",
+   "parent": null,
+   "box_min": [
+    1.933,
+    1.055,
+    -1.435
+   ],
+   "box_max": [
+    2.045,
+    2.145,
+    -0.145
+   ],
+   "triangles": 780,
+   "type": "fixed",
+   "size": [
+    0.112,
+    1.09,
+    1.29
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "window_blind",
+   "parent": null,
+   "box_min": [
+    1.865,
+    2.078,
+    -1.5
+   ],
+   "box_max": [
+    1.945,
+    2.38,
+    -0.08
+   ],
+   "triangles": 314,
+   "type": "fixed",
+   "size": [
+    0.08,
+    0.302,
+    1.42
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "ac_panel",
+   "parent": null,
+   "box_min": [
+    1.925,
+    1.68,
+    0.61
+   ],
+   "box_max": [
+    1.945,
+    2.32,
+    1.49
+   ],
+   "triangles": 11766,
+   "type": "fixed",
+   "size": [
+    0.02,
+    0.64,
+    0.88
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "air_conditioner",
+   "parent": null,
+   "box_min": [
+    1.869,
+    1.789,
+    0.724
+   ],
+   "box_max": [
+    2.265,
+    2.211,
+    1.376
+   ],
+   "triangles": 1650,
+   "type": "fixed",
+   "size": [
+    0.396,
+    0.422,
+    0.652
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wall_switches",
+   "parent": null,
+   "box_min": [
+    -0.283,
+    1.447,
+    -1.9
+   ],
+   "box_max": [
+    0.117,
+    1.533,
+    -1.863
+   ],
+   "triangles": 852,
+   "type": "fixed",
+   "size": [
+    0.4,
+    0.086,
+    0.037
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "wall_socket",
+   "parent": null,
+   "box_min": [
+    1.908,
+    1.187,
+    1.207
+   ],
+   "box_max": [
+    1.945,
+    1.273,
+    1.353
+   ],
+   "triangles": 252,
+   "type": "fixed",
+   "size": [
+    0.037,
+    0.086,
+    0.146
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "wall_sconce",
+   "parent": null,
+   "box_min": [
+    -1.945,
+    2.27,
+    0.165
+   ],
+   "box_max": [
+    -1.78,
+    2.49,
+    0.495
+   ],
+   "triangles": 1812,
+   "type": "fixed",
+   "size": [
+    0.165,
+    0.22,
+    0.33
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "wardrobe_a",
+   "parent": null,
+   "box_min": [
+    -1.936,
+    0.0,
+    0.75
+   ],
+   "box_max": [
+    -1.456,
+    1.9,
+    1.53
+   ],
+   "triangles": 188,
+   "type": "fixed",
+   "size": [
+    0.48,
+    1.9,
+    0.78
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "wardrobe_b",
+   "parent": null,
+   "box_min": [
+    -1.936,
+    0.0,
+    -0.87
+   ],
+   "box_max": [
+    -1.456,
+    1.9,
+    -0.09
+   ],
+   "triangles": 108,
+   "type": "fixed",
+   "size": [
+    0.48,
+    1.9,
+    0.78
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "dresser",
+   "parent": null,
+   "box_min": [
+    -1.936,
+    -0.0,
+    -0.07
+   ],
+   "box_max": [
+    -1.446,
+    1.225,
+    0.73
+   ],
+   "triangles": 116,
+   "type": "fixed",
+   "size": [
+    0.49,
+    1.225,
+    0.8
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "bed_a",
+   "parent": null,
+   "box_min": [
+    0.927,
+    0.0,
+    -1.899
+   ],
+   "box_max": [
+    1.927,
+    1.01,
+    0.151
+   ],
+   "triangles": 348,
+   "type": "fixed",
+   "size": [
+    1.0,
+    1.01,
+    2.05
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "bed_b",
+   "parent": null,
+   "box_min": [
+    -0.106,
+    0.0,
+    0.88
+   ],
+   "box_max": [
+    1.944,
+    1.01,
+    1.88
+   ],
+   "triangles": 348,
+   "type": "fixed",
+   "size": [
+    2.05,
+    1.01,
+    1.0
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "bed_a_mattress",
+   "parent": null,
+   "box_min": [
+    0.96,
+    0.398,
+    -1.846
+   ],
+   "box_max": [
+    1.894,
+    0.593,
+    0.119
+   ],
+   "triangles": 2520,
+   "type": "fixed",
+   "size": [
+    0.934,
+    0.195,
+    1.965
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "bed_b_mattress",
+   "parent": null,
+   "box_min": [
+    -0.073,
+    0.398,
+    0.913
+   ],
+   "box_max": [
+    1.892,
+    0.593,
+    1.847
+   ],
+   "triangles": 2520,
+   "type": "fixed",
+   "size": [
+    1.965,
+    0.195,
+    0.934
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "bed_a_curtain_fixed",
+   "parent": null,
+   "box_min": [
+    0.902,
+    0.105,
+    -1.845
+   ],
+   "box_max": [
+    0.924,
+    0.421,
+    -1.154
+   ],
+   "triangles": 704,
+   "type": "fixed",
+   "size": [
+    0.022,
+    0.316,
+    0.691
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "bed_b_curtain_fixed",
+   "parent": null,
+   "box_min": [
+    1.199,
+    0.105,
+    0.855
+   ],
+   "box_max": [
+    1.89,
+    0.421,
+    0.877
+   ],
+   "triangles": 704,
+   "type": "fixed",
+   "size": [
+    0.691,
+    0.316,
+    0.022
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "nightstand",
+   "parent": null,
+   "box_min": [
+    1.564,
+    0.0,
+    0.245
+   ],
+   "box_max": [
+    1.944,
+    0.56,
+    0.695
+   ],
+   "triangles": 52,
+   "type": "fixed",
+   "size": [
+    0.38,
+    0.56,
+    0.45
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "sofa",
+   "parent": null,
+   "box_min": [
+    -0.98,
+    -0.0,
+    0.44
+   ],
+   "box_max": [
+    -0.11,
+    0.85,
+    1.89
+   ],
+   "triangles": 1192,
+   "type": "fixed",
+   "size": [
+    0.87,
+    0.85,
+    1.45
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "bookcase",
+   "parent": null,
+   "box_min": [
+    -1.32,
+    0.0,
+    1.591
+   ],
+   "box_max": [
+    -0.99,
+    1.06,
+    1.891
+   ],
+   "triangles": 60,
+   "type": "fixed",
+   "size": [
+    0.33,
+    1.06,
+    0.3
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "rug",
+   "parent": null,
+   "box_min": [
+    -1.338,
+    0.0,
+    -1.0
+   ],
+   "box_max": [
+    0.748,
+    0.011,
+    0.2
+   ],
+   "triangles": 3958,
+   "type": "fixed",
+   "size": [
+    2.085,
+    0.011,
+    1.2
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "chair_base",
+   "parent": null,
+   "box_min": [
+    -0.433,
+    0.012,
+    -0.886
+   ],
+   "box_max": [
+    0.173,
+    0.42,
+    -0.297
+   ],
+   "triangles": 3360,
+   "type": "fixed",
+   "size": [
+    0.606,
+    0.408,
+    0.589
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "jacket",
+   "parent": "chair_seat",
+   "box_min": [
+    -0.513,
+    0.33,
+    -0.335
+   ],
+   "box_max": [
+    0.055,
+    1.129,
+    -0.136
+   ],
+   "triangles": 2510,
+   "type": "fixed",
+   "size": [
+    0.567,
+    0.799,
+    0.199
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "duvet_a",
+   "parent": null,
+   "box_min": [
+    0.888,
+    0.469,
+    -1.499
+   ],
+   "box_max": [
+    1.901,
+    0.691,
+    0.081
+   ],
+   "triangles": 16774,
+   "type": "fixed",
+   "size": [
+    1.013,
+    0.222,
+    1.579
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "duvet_b",
+   "parent": null,
+   "box_min": [
+    0.439,
+    0.594,
+    1.008
+   ],
+   "box_max": [
+    1.535,
+    0.963,
+    1.89
+   ],
+   "triangles": 2360,
+   "type": "fixed",
+   "size": [
+    1.096,
+    0.369,
+    0.882
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "pillow_a1",
+   "parent": null,
+   "box_min": [
+    0.933,
+    0.63,
+    -1.774
+   ],
+   "box_max": [
+    1.419,
+    1.015,
+    -1.523
+   ],
+   "triangles": 3116,
+   "type": "fixed",
+   "size": [
+    0.486,
+    0.385,
+    0.251
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "pillow_b1",
+   "parent": null,
+   "box_min": [
+    1.568,
+    0.63,
+    0.898
+   ],
+   "box_max": [
+    1.819,
+    1.015,
+    1.384
+   ],
+   "triangles": 3116,
+   "type": "fixed",
+   "size": [
+    0.251,
+    0.385,
+    0.486
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "pillow_b2",
+   "parent": null,
+   "box_min": [
+    1.568,
+    0.63,
+    1.388
+   ],
+   "box_max": [
+    1.819,
+    1.015,
+    1.874
+   ],
+   "triangles": 3116,
+   "type": "fixed",
+   "size": [
+    0.251,
+    0.385,
+    0.486
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "cushion_a2",
+   "parent": null,
+   "box_min": [
+    1.423,
+    0.639,
+    -1.786
+   ],
+   "box_max": [
+    1.909,
+    1.077,
+    -1.501
+   ],
+   "triangles": 3362,
+   "type": "fixed",
+   "size": [
+    0.486,
+    0.438,
+    0.285
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "throw_blanket",
+   "parent": null,
+   "box_min": [
+    -0.113,
+    0.594,
+    1.168
+   ],
+   "box_max": [
+    0.46,
+    0.776,
+    1.637
+   ],
+   "triangles": 3114,
+   "type": "fixed",
+   "size": [
+    0.573,
+    0.182,
+    0.469
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "robe",
+   "parent": null,
+   "box_min": [
+    -1.944,
+    0.757,
+    1.572
+   ],
+   "box_max": [
+    -1.779,
+    1.855,
+    1.859
+   ],
+   "triangles": 2822,
+   "type": "fixed",
+   "size": [
+    0.165,
+    1.098,
+    0.287
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "hanging_clothes",
+   "parent": null,
+   "box_min": [
+    -1.895,
+    0.56,
+    1.308
+   ],
+   "box_max": [
+    -1.487,
+    1.822,
+    1.492
+   ],
+   "triangles": 3310,
+   "type": "fixed",
+   "size": [
+    0.408,
+    1.262,
+    0.184
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "laundry_hamper",
+   "parent": null,
+   "box_min": [
+    -1.317,
+    0.0,
+    -1.596
+   ],
+   "box_max": [
+    -0.945,
+    0.666,
+    -1.224
+   ],
+   "triangles": 3310,
+   "type": "fixed",
+   "size": [
+    0.372,
+    0.666,
+    0.372
+   ],
+   "collider": "trimesh",
+   "body": "dynamic"
+  },
+  {
+   "node": "duffel_bag",
+   "parent": null,
+   "box_min": [
+    0.814,
+    0.001,
+    0.258
+   ],
+   "box_max": [
+    1.294,
+    0.319,
+    0.521
+   ],
+   "triangles": 3146,
+   "type": "fixed",
+   "size": [
+    0.48,
+    0.318,
+    0.262
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "side_table",
+   "parent": null,
+   "box_min": [
+    -0.875,
+    0.001,
+    0.212
+   ],
+   "box_max": [
+    -0.275,
+    0.582,
+    0.427
+   ],
+   "triangles": 2088,
+   "type": "fixed",
+   "size": [
+    0.6,
+    0.581,
+    0.215
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "table_lamp",
+   "parent": null,
+   "box_min": [
+    1.696,
+    0.56,
+    0.261
+   ],
+   "box_max": [
+    1.894,
+    0.89,
+    0.459
+   ],
+   "triangles": 2894,
+   "type": "fixed",
+   "size": [
+    0.198,
+    0.33,
+    0.198
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "nightstand_things",
+   "parent": null,
+   "box_min": [
+    1.655,
+    0.56,
+    0.361
+   ],
+   "box_max": [
+    1.867,
+    0.621,
+    0.607
+   ],
+   "triangles": 1748,
+   "type": "fixed",
+   "size": [
+    0.212,
+    0.061,
+    0.246
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "perfumes",
+   "parent": null,
+   "box_min": [
+    -1.81,
+    1.225,
+    0.0
+   ],
+   "box_max": [
+    -1.58,
+    1.409,
+    0.42
+   ],
+   "triangles": 2356,
+   "type": "fixed",
+   "size": [
+    0.23,
+    0.184,
+    0.42
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wash_bag",
+   "parent": null,
+   "box_min": [
+    -1.72,
+    1.225,
+    0.455
+   ],
+   "box_max": [
+    -1.608,
+    1.351,
+    0.733
+   ],
+   "triangles": 2962,
+   "type": "fixed",
+   "size": [
+    0.112,
+    0.126,
+    0.277
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "toy_car_1",
+   "parent": null,
+   "box_min": [
+    -1.699,
+    1.9,
+    1.151
+   ],
+   "box_max": [
+    -1.551,
+    1.974,
+    1.429
+   ],
+   "triangles": 746,
+   "type": "fixed",
+   "size": [
+    0.148,
+    0.074,
+    0.277
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "toy_car_2",
+   "parent": null,
+   "box_min": [
+    -1.693,
+    1.9,
+    0.843
+   ],
+   "box_max": [
+    -1.557,
+    1.974,
+    1.117
+   ],
+   "triangles": 746,
+   "type": "fixed",
+   "size": [
+    0.135,
+    0.074,
+    0.274
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "printed_columns_model",
+   "parent": null,
+   "box_min": [
+    -1.7,
+    1.9,
+    -0.685
+   ],
+   "box_max": [
+    -1.57,
+    2.05,
+    -0.455
+   ],
+   "triangles": 794,
+   "type": "fixed",
+   "size": [
+    0.13,
+    0.15,
+    0.23
+   ],
+   "collider": "box",
+   "body": "dynamic"
+  },
+  {
+   "node": "books",
+   "parent": null,
+   "box_min": [
+    -1.279,
+    0.06,
+    1.671
+   ],
+   "box_max": [
+    -1.015,
+    0.991,
+    1.871
+   ],
+   "triangles": 264,
+   "type": "fixed",
+   "size": [
+    0.263,
+    0.93,
+    0.199
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "bookcase_top",
+   "parent": null,
+   "box_min": [
+    -1.322,
+    1.06,
+    1.623
+   ],
+   "box_max": [
+    -0.995,
+    1.342,
+    1.848
+   ],
+   "triangles": 1696,
+   "type": "fixed",
+   "size": [
+    0.327,
+    0.282,
+    0.225
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "wall_shelf_1",
+   "parent": null,
+   "box_min": [
+    0.575,
+    1.7,
+    1.664
+   ],
+   "box_max": [
+    1.275,
+    1.85,
+    1.899
+   ],
+   "triangles": 84,
+   "type": "fixed",
+   "size": [
+    0.7,
+    0.15,
+    0.235
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "wall_shelf_2",
+   "parent": null,
+   "box_min": [
+    -0.185,
+    1.89,
+    1.664
+   ],
+   "box_max": [
+    0.515,
+    2.04,
+    1.899
+   ],
+   "triangles": 84,
+   "type": "fixed",
+   "size": [
+    0.7,
+    0.15,
+    0.235
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "wall_shelf_3",
+   "parent": null,
+   "box_min": [
+    -0.955,
+    1.7,
+    1.664
+   ],
+   "box_max": [
+    -0.255,
+    1.85,
+    1.899
+   ],
+   "triangles": 84,
+   "type": "fixed",
+   "size": [
+    0.7,
+    0.15,
+    0.235
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "trophies",
+   "parent": null,
+   "box_min": [
+    0.654,
+    1.85,
+    1.757
+   ],
+   "box_max": [
+    1.232,
+    2.054,
+    1.821
+   ],
+   "triangles": 1562,
+   "type": "fixed",
+   "size": [
+    0.578,
+    0.204,
+    0.064
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "ivy_shelf_things",
+   "parent": null,
+   "box_min": [
+    -0.103,
+    1.692,
+    1.635
+   ],
+   "box_max": [
+    0.422,
+    2.218,
+    1.829
+   ],
+   "triangles": 1852,
+   "type": "fixed",
+   "size": [
+    0.526,
+    0.526,
+    0.194
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "certificate",
+   "parent": null,
+   "box_min": [
+    -0.85,
+    1.85,
+    1.759
+   ],
+   "box_max": [
+    -0.338,
+    2.14,
+    1.839
+   ],
+   "triangles": 1328,
+   "type": "fixed",
+   "size": [
+    0.512,
+    0.29,
+    0.08
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "year_sign",
+   "parent": null,
+   "box_min": [
+    -0.01,
+    1.744,
+    1.88
+   ],
+   "box_max": [
+    0.355,
+    1.902,
+    1.899
+   ],
+   "triangles": 1392,
+   "type": "fixed",
+   "size": [
+    0.365,
+    0.158,
+    0.019
+   ],
+   "collider": "none",
+   "body": "static"
+  },
+  {
+   "node": "hall_floor_and_walls",
+   "parent": null,
+   "box_min": [
+    -3.216,
+    -0.06,
+    -3.171
+   ],
+   "box_max": [
+    -0.968,
+    2.4,
+    -0.923
+   ],
+   "triangles": 52,
+   "type": "fixed",
+   "size": [
+    2.248,
+    2.46,
+    2.248
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  },
+  {
+   "node": "hall_ceiling",
+   "parent": null,
+   "box_min": [
+    -3.216,
+    2.389,
+    -3.171
+   ],
+   "box_max": [
+    -1.039,
+    2.46,
+    -0.994
+   ],
+   "triangles": 358,
+   "type": "fixed",
+   "size": [
+    2.177,
+    0.071,
+    2.177
+   ],
+   "collider": "box",
+   "body": "static"
+  },
+  {
+   "node": "hall_cabinet",
+   "parent": null,
+   "box_min": [
+    -2.912,
+    0.0,
+    -2.867
+   ],
+   "box_max": [
+    -2.049,
+    0.96,
+    -2.004
+   ],
+   "triangles": 68,
+   "type": "fixed",
+   "size": [
+    0.863,
+    0.96,
+    0.863
+   ],
+   "collider": "trimesh",
+   "body": "static"
+  }
+ ],
+ "materials": [
+  "lacquer_eeece7",
+  "lacquer_f4f2ee",
+  "matte_3b3d42",
+  "matte_4a4d55",
+  "matte_4a4f66",
+  "matte_6a6d75",
+  "glow_7fc4ff",
+  "glow_8f6bff",
+  "matte_b9bcc2",
+  "glow_3f62ff",
+  "glow_59c8ff",
+  "fabric_b38a5b",
+  "wood_d8b27a",
+  "plastic_f1efeb",
+  "matte_45474d",
+  "matte_d5d7da",
+  "matte_55585f",
+  "paper_5d9a50",
+  "paper_f6f5f1",
+  "screen_27478f",
+  "screen_3f74c4",
+  "screen_6fa8e8",
+  "screen_fff1c9",
+  "screen_1f2536",
+  "screen_2b3247",
+  "screen_46506b",
+  "screen_5b9bff",
+  "screen_a9b2c6",
+  "screen_d9a45b",
+  "screen_e8eaf0",
+  "paper_8d93a0",
+  "matte_f4f2ee",
+  "matte_e3a043",
+  "matte_f0c274",
+  "matte_4b4d54",
+  "glow_59a4ff",
+  "matte_eba63a",
+  "matte_e9ebee",
+  "matte_f3f2ee",
+  "matte_a5383d",
+  "matte_2f459c",
+  "matte_d8b27a",
+  "matte_4f8a45",
+  "matte_5d9a50",
+  "matte_6d9a4e",
+  "matte_c5d3d8",
+  "matte_f1efeb",
+  "metal_9a9791",
+  "matte_e6e6e4",
+  "matte_a3a7ae",
+  "matte_3f7a55",
+  "matte_e9dfc6",
+  "matte_5a5d65",
+  "matte_6b6f78",
+  "tile_b9b1a4",
+  "tile_e6e0d6",
+  "wall_d9c9b0",
+  "wall_ecdcbc",
+  "wall_c9cfa4",
+  "lacquer_f3efe6",
+  "plastic_c3a062",
+  "wall_e0d3a6",
+  "wall_f0dfc4",
+  "lacquer_9a6334",
+  "lacquer_b07a45",
+  "metal_f7f5f0",
+  "glow_fff3cf",
+  "plastic_4a4a4e",
+  "plastic_7d766c",
+  "plastic_f3f0ea",
+  "frosted_8f9c92",
+  "metal_c8b88e",
+  "metal_f5f4f1",
+  "metal_4a4a4e",
+  "frosted_9fae9f",
+  "fabric_c9c4b6",
+  "fabric_ebe8df",
+  "lacquer_b9762f",
+  "lacquer_d0924b",
+  "matte_4a4a4e",
+  "matte_c9bd9d",
+  "matte_d8cdb0",
+  "matte_efe6cd",
+  "plastic_7a2a20",
+  "plastic_b5262b",
+  "plastic_f3ecd6",
+  "wall_f6f3ec",
+  "glow_ffe9b8",
+  "lacquer_a9abb0",
+  "lacquer_f1efea",
+  "lacquer_dedbd4",
+  "lacquer_f6f4f0",
+  "fabric_8b8787",
+  "fabric_8a8180",
+  "fabric_4a4a4e",
+  "fabric_6d6660",
+  "fabric_c3b7ad",
+  "fabric_cbbfb5",
+  "fabric_847769",
+  "fabric_8a7f72",
+  "fabric_a5988a",
+  "fabric_cfc4b4",
+  "chrome_c9ccd1",
+  "plastic_4a4b50",
+  "plastic_66686f",
+  "fabric_4a4a50",
+  "fabric_9fb1c4",
+  "fabric_a9b8c8",
+  "fabric_b9b0a0",
+  "fabric_c4baaa",
+  "fabric_ded8cb",
+  "fabric_e6e2d8",
+  "fabric_cfd2d3",
+  "fabric_767a6e",
+  "fabric_85868b",
+  "fabric_4a566b",
+  "fabric_d8cdb9",
+  "fabric_efece6",
+  "fabric_5a5c62",
+  "fabric_5b6b86",
+  "fabric_7a4a46",
+  "fabric_a9abb0",
+  "fabric_8c8580",
+  "fabric_e4ded4",
+  "fabric_59614a",
+  "fabric_7d8a62",
+  "lacquer_4a4a4e",
+  "lacquer_504845",
+  "plastic_f4f1ea",
+  "plastic_fbf6ea",
+  "glow_fff0c0",
+  "glow_4fa3ff",
+  "matte_a9774a",
+  "matte_e8e2d6",
+  "glass_bottle_4f4640",
+  "glass_bottle_55565b",
+  "glass_bottle_5b5048",
+  "glass_bottle_8fcfb8",
+  "glass_bottle_c7a560",
+  "glass_bottle_c98f4e",
+  "glass_bottle_d9dfe2",
+  "glass_bottle_f6f4ee",
+  "fabric_5a4038",
+  "fabric_c7a560",
+  "plastic_4a5058",
+  "plastic_f0c419",
+  "matte_3f8f96",
+  "matte_cfd2d4",
+  "paper_55606f",
+  "paper_6f7f94",
+  "paper_7a6d86",
+  "paper_8b9a86",
+  "paper_9a5a4c",
+  "paper_c9c3b4",
+  "paper_d9d3c6",
+  "plastic_5d5854",
+  "plastic_b5363a",
+  "plastic_c79a8e",
+  "plastic_efece6",
+  "lacquer_d9d7d2",
+  "metal_d9b24a",
+  "plastic_dfe6ea",
+  "matte_3f7a45",
+  "matte_58965a",
+  "matte_5b4a3c",
+  "matte_d8c7a8",
+  "matte_d9a9b4",
+  "matte_efece6",
+  "matte_f6f4ee",
+  "lacquer_8d93a0",
+  "lacquer_c9b48a",
+  "lacquer_fbf9f3",
+  "lacquer_d8c7a8",
+  "wall_d9c7a6",
+  "wall_e6e0d6",
+  "wall_fff1c9",
+  "lacquer_4d4e54",
+  "lacquer_56575d",
+  "lacquer_8a8a90"
+ ]
+}

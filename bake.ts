@@ -1,0 +1,11 @@
+import { writeFileSync } from 'node:fs';
+import { newRoom } from '../tests/env.ts';
+import { Game } from '../src/sim/game.ts';
+import { buildNav } from '../src/ai/navbuild.ts';
+const t = Date.now();
+const g = new Game(newRoom(), { seed: 1, sandbox: true, players: [{ id: 'p', name: '', color: 0, role: 'hider', ai: true }] });
+const d = buildNav(g, (s) => console.log(s));
+writeFileSync(new URL('../src/ai/nav.json', import.meta.url), JSON.stringify(d));
+for (const [k, v] of Object.entries(d.spots)) console.log(k.padEnd(28), v.length, v.slice(0, 2).map((a) => [d.pos[a.node * 3], d.pos[a.node * 3 + 1], d.pos[a.node * 3 + 2], a.hang ? 'hang ' + a.hang : ''].join(' ')).join(' | '));
+for (const [k, v] of Object.entries(d.doors)) console.log(k.padEnd(28), v.length, 'blocks', d.blocks[k].length, v[0] ? [d.pos[v[0].node * 3], d.pos[v[0].node * 3 + 1], d.pos[v[0].node * 3 + 2], v[0].hang ?? ''].join(' ') : '');
+console.log('bytes', JSON.stringify(d).length, 'ms', Date.now() - t);
